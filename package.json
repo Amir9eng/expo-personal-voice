@@ -1,0 +1,68 @@
+{
+  "name": "expo-personal-voice",
+  "version": "0.1.0",
+  "description": "Speak with the user's own voice: Apple Personal Voice for Expo and React Native, for people who use an app to talk.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "node internal/module_scripts/build.js",
+    "clean": "node internal/module_scripts/clean.js",
+    "lint": "eslint src/",
+    "test": "node internal/module_scripts/test.js",
+    "prepare": "node internal/module_scripts/prepare.js",
+    "open:ios": "node internal/module_scripts/open-ios.js",
+    "open:android": "node internal/module_scripts/open-android.js"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "expo-module",
+    "personal-voice",
+    "text-to-speech",
+    "tts",
+    "speech",
+    "aac",
+    "accessibility",
+    "als",
+    "ios",
+    "swift"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amir9eng/expo-personal-voice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Amir9eng/expo-personal-voice/issues"
+  },
+  "author": "amirmukhtar (https://github.com/Amir9eng)",
+  "license": "MIT",
+  "homepage": "https://github.com/Amir9eng/expo-personal-voice#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@react-native/jest-preset": "0.88.2",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "babel-preset-expo": "~58.0.22",
+    "eslint": "~9.39.4",
+    "eslint-config-universe": "^16.1.2",
+    "expo": "^58.0.21",
+    "jest": "^30.0.0",
+    "jest-expo": "~58.0.13",
+    "prettier": "^3.0.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "typescript": "~6.0.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "roots": [
+      "<rootDir>/src"
+    ]
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}
