@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-personal-voice": [
+        "../src/index.ts"
+      ],
+      "expo-personal-voice/*": [
+        "../src/*"
+      ]
+    }
+  }
+}
