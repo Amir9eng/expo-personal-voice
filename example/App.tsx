@@ -44,7 +44,8 @@ const CATEGORIES: Category[] = [
       { emoji: '🙏', label: 'Please' },
       { emoji: '💚', label: 'Thank you' },
       { emoji: '👋', label: 'Hello', say: 'Hello! Nice to see you.' },
-      { emoji: '🫡', label: 'Bye', say: 'Goodbye, see you soon.' },
+      // Not 🫡: React Native cuts off its right side at this size.
+      { emoji: '🤗', label: 'Bye', say: 'Goodbye, see you soon.' },
       { emoji: '⏳', label: 'Wait', say: 'Give me a moment, I am typing.' },
       { emoji: '🔁', label: 'Again', say: 'Could you say that again, please?' },
       { emoji: '❤️', label: 'Love you', say: 'I love you.' },
