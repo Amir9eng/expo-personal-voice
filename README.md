@@ -11,6 +11,8 @@ if ((await requestAuthorization()) === 'authorized') {
 }
 ```
 
+<img src="https://raw.githubusercontent.com/Amir9eng/expo-personal-voice/main/docs/say-it.png" width="260" alt="The example app: a talk board with colour-coded word tiles, a sentence bar where the part being spoken is outlined, and a big Speak button" />
+
 - **The user's own voice**, or any voice on the device.
 - **Heard with the silent switch on.** For someone who talks through your app, it's their voice, not a sound effect. Music gets quieter while it speaks, then comes back.
 - **Word by word:** a callback for each word, to highlight it as it's said.
