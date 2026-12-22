@@ -1,0 +1,29 @@
+# Builds a sentence and speaks it with one of Apple's voices. The Simulator has no Personal Voice:
+# test that on an iPhone (see the README).
+appId: com.amir9eng.expopersonalvoice.example
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Say it"
+    timeout: 60000
+- waitForAnimationToEnd
+- tapOn: "Needs"
+- extendedWaitUntil:
+    visible: "water"
+    timeout: 5000
+- tapOn: "water"
+- tapOn: "Feelings"
+- extendedWaitUntil:
+    visible: "tired"
+    timeout: 5000
+- tapOn: "tired"
+- tapOn: "Needs"
+- tapOn: "medicine"
+- assertVisible: "Remove medicine"
+- tapOn: "Delete last word"
+- assertNotVisible: "Remove medicine"
+- assertVisible: "Remove water"
+- tapOn: "🔊 Speak"
+- takeScreenshot: say-it
+- tapOn: "Clear"
+- assertNotVisible: "Remove water"
