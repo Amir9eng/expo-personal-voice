@@ -1,6 +1,6 @@
 {
   "name": "expo-personal-voice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Speak with the user's own voice: Apple Personal Voice for Expo and React Native, for people who use an app to talk.",
   "main": "build/index.js",
   "types": "build/index.d.ts",
